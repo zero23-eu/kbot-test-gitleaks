@@ -17,7 +17,7 @@ git config hooks.gitleaks false
 
 ## Check that it works
 ```
-echo 'TELE_TOKEN=7123456789:AAHdqTcvCH1vGWJxfSeofSAs0K5PALDsaw9' > test.env
+echo 'TELEGRAM_TOKEN=7123456789:AAHdqTcvCH1vGWJxfSeofSAs0K5PALDsaw9' > test.env
 git add test.env
 git commit -m "test"   # rejected by the hook
 git reset test.env && rm test.env

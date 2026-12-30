@@ -3,10 +3,10 @@
 # Usage: curl -fsSL https://raw.githubusercontent.com/zero23-eu/kbot-test-gitleaks/main/scripts/install.sh | sh
 set -e
 
-VERSION=8.18.4
+VERSION=8.30.1
 BASE=https://raw.githubusercontent.com/zero23-eu/kbot-test-gitleaks/main
 
-if ! command -v gitleaks >/dev/null 2>&1; then
+if ! gitleaks version 2>/dev/null | grep -q "$VERSION"; then
   case "$(uname -s)" in
     Linux) OS=linux ;;
     Darwin) OS=darwin ;;
