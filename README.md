@@ -3,12 +3,17 @@
 Before each commit, [gitleaks](https://github.com/gitleaks/gitleaks) scans the staged changes. If it finds a secret (for example a Telegram bot token), the commit is rejected.
 
 ## Setup
-1. Install gitleaks (https://github.com/gitleaks/gitleaks#installing), e.g. `brew install gitleaks`.
-2. Install the hook:
-   ```
-   cp scripts/pre-commit .git/hooks/pre-commit
-   chmod +x .git/hooks/pre-commit
-   ```
+Run inside your git repository (installs gitleaks for your OS if missing, installs the hook and enables it):
+```
+curl -fsSL https://raw.githubusercontent.com/zero23-eu/kbot-test-gitleaks/main/scripts/install.sh | sh
+```
+Make sure `~/.local/bin` is in your `PATH`.
+
+Enable / disable the hook:
+```
+git config hooks.gitleaks true
+git config hooks.gitleaks false
+```
 
 ## Check that it works
 ```
