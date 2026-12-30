@@ -22,3 +22,7 @@ git add test.env
 git commit -m "test"   # rejected by the hook
 git reset test.env && rm test.env
 ```
+
+## Result
+
+![gitleaks pre-commit result](docs/gitleaks-test.png)
